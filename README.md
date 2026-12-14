@@ -189,6 +189,8 @@ Annotation Classes (e.g., Building, Vegetation, Water, Road)
 Annotations for image segmentation and classification
 ### Project Overview & Image Upload → `GET /projects/{id}`
 <img src="prototype demo/4.jpeg" width="600" alt="Project Details">
+<img src="prototype demo/5.jpeg" width="600" alt="Project Details">
+<img src="prototype demo/6.jpeg" width="600" alt="Project Details">
 
 - Project information
 - Uploaded images table (including Width, Height, Bands, and CRS)
