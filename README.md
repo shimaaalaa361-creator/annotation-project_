@@ -167,16 +167,18 @@ annotation-project/checkpoint/sam_vit_b_01ec64.pth
 ```
 🧭 Project Walkthrough
 Welcome Page → GET /
-<img src="prototype demo/1.jpeg" width="600" alt="Welcome Page">j
+<img src="prototype demo/1.jpeg" width="600" alt="Welcome Page">
+
+j
 The GeoLens welcome page introduces the project, provides a brief overview, and includes a Get Started button for user registration.
 
 Authentication → GET /login | GET /register
-<img src="prototype demo/Screenshot 2026-06-20 210229.png" width="600" alt="Register">
+<img src="prototype demo/2.jpeg" width="600" alt="Register">
 
 A secure authentication system built with Laravel Breeze (Blade Stack), allowing users to register and log in.
 
 Create a Project → GET /projects/create | POST /projects
-<img src="prototype demo/Screenshot 2026-06-20 210743.png" width="600" alt="Projects">
+<img src="prototype demo/3.jpeg" width="600" alt="Projects">
 
 Create a new project by providing a project name and an optional description.
 
@@ -186,7 +188,7 @@ Satellite Images (.tif files)
 Annotation Classes (e.g., Building, Vegetation, Water, Road)
 Annotations for image segmentation and classification
 ### Project Overview & Image Upload → `GET /projects/{id}`
-<img src="prototype demo/Screenshot 2026-06-20 210928.png" width="600" alt="Project Details">
+<img src="prototype demo/4.jpeg" width="600" alt="Project Details">
 
 - Project information
 - Uploaded images table (including Width, Height, Bands, and CRS)
